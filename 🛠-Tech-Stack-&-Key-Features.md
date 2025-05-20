@@ -1,5 +1,3 @@
-## 🛠 Tech Stack & Key Features
-
 ### Framework & Language
 * **SvelteKit (v2)** with **TypeScript** for fast, type-safe full-stack routing.
 * **Vite** as the dev/build engine.
