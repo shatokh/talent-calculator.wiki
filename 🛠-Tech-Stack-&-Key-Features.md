@@ -1,5 +1,5 @@
 ### Framework & Language
-* **SvelteKit (v2)** with **TypeScript** for fast, type-safe full-stack routing.
+* **SvelteKit (v5)** with **TypeScript** for fast, type-safe full-stack routing.
 * **Vite** as the dev/build engine.
 
 ### Styling & UI
