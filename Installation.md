@@ -86,7 +86,7 @@ npm run test:unit -- --watch
 
 **Prerequisites**
 
-- Node.js ≥14
+- Node.js ≥21
 - Dev server running on `http://localhost:5173` (`npm run dev`)
 
 **Install**
